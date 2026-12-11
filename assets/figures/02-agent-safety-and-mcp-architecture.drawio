@@ -1,0 +1,110 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="diagram-1" name="Fail-Closed Agent Safety Architecture">
+    <mxGraphModel dx="1160" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="700" background="#F7F5F0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="&lt;b&gt;Fail-Closed Agent Safety — Read-Only Default to Human-Approved Action&lt;/b&gt;" style="role=header;fillColor=none;strokeColor=none;fontSize=22;fontColor=#1B1E23;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1100" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="Six-stage defense chain isolating untrusted external content from irreversible outbound side effects" style="role=header;fillColor=none;strokeColor=none;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="30" y="52" width="1100" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_read" value="&lt;b&gt;Layer 1 · Read-Only Discovery (Safe Default)&lt;/b&gt;" style="container=1;rounded=1;fillColor=#EEF4FF;strokeColor=#93C5FD;strokeWidth=1.5;fontSize=15;fontColor=#1E3A8A;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="88" width="790" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_human" value="&lt;b&gt;Layer 2 · Human Approval&lt;/b&gt;" style="container=1;rounded=1;fillColor=#FEF9E7;strokeColor=#FDE047;strokeWidth=1.5;fontSize=15;fontColor=#854D0E;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="274" width="790" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_exec" value="&lt;b&gt;Layer 3 · Audited Execution&lt;/b&gt;" style="container=1;rounded=1;fillColor=#ECFDF3;strokeColor=#86EFAC;strokeWidth=1.5;fontSize=15;fontColor=#166534;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="460" width="790" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_deny" value="&lt;b&gt;Fail-Closed Denials&lt;/b&gt;" style="container=1;rounded=1;fillColor=#FEF2F2;strokeColor=#FCA5A5;strokeWidth=1.5;fontSize=15;fontColor=#7F1D1D;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="864" y="88" width="266" height="536" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Tool Discovery &amp; Scope&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;OAuth defaults to read-only&lt;br&gt;explicit JSON tool schemas&lt;br&gt;secrets never leave server&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#1D4ED8;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_read">
+          <mxGeometry x="18" y="46" width="340" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="b01" value="01" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#1D4ED8;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_read">
+          <mxGeometry x="326" y="34" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Untrusted Content Sanitizer&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Strips scripts &amp; unsafe HTML&lt;br&gt;tags body untrusted-external&lt;br&gt;blocks SSRF &amp; CRLF injection&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#1D4ED8;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_read">
+          <mxGeometry x="426" y="46" width="346" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="b02" value="02" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#1D4ED8;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_read">
+          <mxGeometry x="740" y="34" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Local Draft + SHA-256 Hash&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;email_create_draft mode 0600&lt;br&gt;binds recipients + body hash&lt;br&gt;never touches provider outbox&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#CA8A04;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_human">
+          <mxGeometry x="18" y="46" width="340" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="b03" value="03" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#CA8A04;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_human">
+          <mxGeometry x="326" y="34" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Human Single-Use Token&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Minted out-of-band via CLI&lt;br&gt;bound to account + draft hash&lt;br&gt;15m TTL, stored hashed only&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#EA580C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_human">
+          <mxGeometry x="426" y="46" width="346" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="b04" value="04" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#EA580C;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_human">
+          <mxGeometry x="740" y="34" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Dual Switch &amp; Budget Check&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;EMAIL_ENABLE_SEND + account&lt;br&gt;recipient allowlist &amp; rate cap&lt;br&gt;hard submission budget limit&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_exec">
+          <mxGeometry x="18" y="46" width="340" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="b05" value="05" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#15803D;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_exec">
+          <mxGeometry x="326" y="34" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Token Burn &amp; Audited Send&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Token burned before SMTP&lt;br&gt;TLS 465 delivery + receipt&lt;br&gt;secrets redacted in stderr&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_exec">
+          <mxGeometry x="426" y="46" width="346" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="b06" value="06" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#15803D;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_exec">
+          <mxGeometry x="740" y="34" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Injection / SSRF Block&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Private/loopback hosts&lt;br&gt;or header CRLF blocked&lt;br&gt;before socket opens&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#FCA5A5;strokeWidth=1.4;dashed=1;accentColor=#B91C1C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_deny">
+          <mxGeometry x="16" y="50" width="234" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Tamper / Replay Block&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Edited draft hash miss&lt;br&gt;expired or reused token&lt;br&gt;-&gt; APPROVAL_INVALID&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#FCA5A5;strokeWidth=1.4;dashed=1;accentColor=#B91C1C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_deny">
+          <mxGeometry x="16" y="212" width="234" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Policy / Budget Halt&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Send disabled default&lt;br&gt;allowlist miss or cap&lt;br&gt;halts SMTP before dial&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#FCA5A5;strokeWidth=1.4;dashed=1;accentColor=#B91C1C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_deny">
+          <mxGeometry x="16" y="374" width="234" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1D4ED8;strokeWidth=2;fontSize=13;fontColor=#1B1E23;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c1" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1D4ED8;strokeWidth=2;fontSize=13;fontColor=#1B1E23;exitX=0.5;exitY=1.0;entryX=0.8;entryY=0.0;" edge="1" parent="1" source="c2" target="c3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="629" y="263" />
+              <mxPoint x="320" y="263" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#CA8A04;strokeWidth=2;fontSize=13;fontColor=#1B1E23;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#EA580C;strokeWidth=2;fontSize=13;fontColor=#1B1E23;exitX=0.5;exitY=1.0;entryX=0.8;entryY=0.0;" edge="1" parent="1" source="c4" target="c5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="629" y="449" />
+              <mxPoint x="320" y="449" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#15803D;strokeWidth=2;fontSize=13;fontColor=#1B1E23;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c5" target="c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#B91C1C;strokeWidth=2;fontSize=13;fontColor=#1B1E23;dashed=1;dashPattern=6 4;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c2" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#B91C1C;strokeWidth=2;fontSize=13;fontColor=#1B1E23;dashed=1;dashPattern=6 4;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c4" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#B91C1C;strokeWidth=2;fontSize=13;fontColor=#1B1E23;dashed=1;dashPattern=6 4;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c6" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ftr_legend" value="Invariant: Sending is disabled by default; an agent cannot self-mint an approval token inside the MCP session." style="role=footer;rounded=1;fillColor=#EFECE4;strokeColor=#D6D1C4;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="654" width="1100" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

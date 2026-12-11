@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" role="img">
+  <defs>
+    <filter id="card-shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1b1e23" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-15803d" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#15803D"/></marker>
+    <marker id="arrow-1d4ed8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1D4ED8"/></marker>
+    <marker id="arrow-4338ca" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4338CA"/></marker>
+    <marker id="arrow-b91c1c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B91C1C"/></marker>
+    <marker id="arrow-ca8a04" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#CA8A04"/></marker>
+    <marker id="arrow-ea580c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#EA580C"/></marker>
+  </defs>
+  <rect data-role="canvas-bg" x="0" y="0" width="1160" height="680" rx="12" fill="#F7F5F0" stroke="#d6d1c4" stroke-width="1"/>
+  <g data-role="zone" data-vertex="zone_edge" data-bbox="30,88,246,520">
+    <rect x="30" y="88" width="246" height="520" rx="12" fill="#FFF3EC" stroke="#FDBA74" stroke-width="1.5"/>
+    <text x="44.0" y="111.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#9A3412"><tspan xml:space="preserve" font-weight="700">01 · Edge &amp; Clients</tspan></text>
+  </g>
+  <g data-role="zone" data-vertex="zone_proto" data-bbox="314,88,246,520">
+    <rect x="314" y="88" width="246" height="520" rx="12" fill="#EEF4FF" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="328.0" y="111.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#1E3A8A"><tspan xml:space="preserve" font-weight="700">02 · Protocol &amp; Auth</tspan></text>
+  </g>
+  <g data-role="zone" data-vertex="zone_tools" data-bbox="598,88,246,520">
+    <rect x="598" y="88" width="246" height="520" rx="12" fill="#ECFDF3" stroke="#86EFAC" stroke-width="1.5"/>
+    <text x="612.0" y="111.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#166534"><tspan xml:space="preserve" font-weight="700">03 · Public Tools</tspan></text>
+  </g>
+  <g data-role="zone" data-vertex="zone_verify" data-bbox="882,88,248,520">
+    <rect x="882" y="88" width="248" height="520" rx="12" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="1.5"/>
+    <text x="896.0" y="111.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#3730A3"><tspan xml:space="preserve" font-weight="700">04 · Offline CI</tspan></text>
+  </g>
+  <g data-role="header" data-vertex="hdr_title" data-bbox="30,18,1100,32">
+    <text x="32.0" y="40.2" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="22" font-weight="400" fill="#1B1E23"><tspan xml:space="preserve" font-weight="700">Spartina Open-Source Ecosystem — Local-to-Cloud Agent Layers</tspan></text>
+  </g>
+  <g data-role="header" data-vertex="hdr_sub" data-bbox="30,52,1100,22">
+    <text x="32.0" y="66.0" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#525B6B"><tspan xml:space="preserve">Public repositories and protocol boundaries connecting browser/CLI clients to policy-gated tools</tspan></text>
+  </g>
+  <g data-role="footer" data-vertex="ftr_legend" data-bbox="30,634,1100,30">
+    <rect x="30" y="634" width="1100" height="30" rx="8" fill="#EFECE4" stroke="#D6D1C4" stroke-width="1"/>
+    <text x="44.0" y="652.0" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#525B6B"><tspan xml:space="preserve">Legend: Terracotta = Edge/Clients | Cobalt = MCP/OAuth | Emerald = Tool Plane | Indigo = Offline CI | Crimson dashed = Fail-closed guard</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_ac" data-bbox="44,142,218,130">
+    <rect x="44" y="142" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="45" y="150" width="4" height="114" rx="2" fill="#EA580C"/>
+    <text x="60.0" y="166.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">agent-continue</tspan></text>
+    <text x="60.0" y="185.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">v5.9.1 Manifest V3</tspan></text>
+    <text x="60.0" y="203.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">browser automation +</tspan></text>
+    <text x="60.0" y="221.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">26-tool OS MCP bridge</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_clients" data-bbox="44,294,218,130">
+    <rect x="44" y="294" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="45" y="302" width="4" height="114" rx="2" fill="#EA580C"/>
+    <text x="60.0" y="318.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">MCP Client Surfaces</tspan></text>
+    <text x="60.0" y="337.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">ChatGPT, Codex, CLI,</tspan></text>
+    <text x="60.0" y="355.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">OpenCode &amp; Inspector</tspan></text>
+    <text x="60.0" y="373.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">stdio or HTTPS MCP</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_human" data-bbox="44,446,218,130">
+    <rect x="44" y="446" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#FDE047" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="45" y="454" width="4" height="114" rx="2" fill="#CA8A04"/>
+    <text x="60.0" y="470.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Human Operator</tspan></text>
+    <text x="60.0" y="489.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">Reviews local drafts</tspan></text>
+    <text x="60.0" y="507.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">mints 1-use tokens</tspan></text>
+    <text x="60.0" y="525.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">outside agent shell</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_mcp" data-bbox="328,142,218,130">
+    <rect x="328" y="142" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="329" y="150" width="4" height="114" rx="2" fill="#1D4ED8"/>
+    <text x="344.0" y="166.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">MCP Transport</tspan></text>
+    <text x="344.0" y="185.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">JSON-RPC 2.0 stdio</tspan></text>
+    <text x="344.0" y="203.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">or Streamable HTTP</tspan></text>
+    <text x="344.0" y="221.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">strict tool schemas</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_oauth" data-bbox="328,294,218,130">
+    <rect x="328" y="294" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="329" y="302" width="4" height="114" rx="2" fill="#1D4ED8"/>
+    <text x="344.0" y="318.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">OAuth 2.1 + Bearer</tspan></text>
+    <text x="344.0" y="337.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">RFC 9728 / 8414 / 7591</tspan></text>
+    <text x="344.0" y="355.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">mandatory PKCE S256</tspan></text>
+    <text x="344.0" y="373.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">read-only default</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_gate" data-bbox="328,446,218,130">
+    <rect x="328" y="446" width="218" height="130" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4" stroke-dasharray="5 3" filter="url(#card-shadow)"/>
+    <rect x="329" y="454" width="4" height="114" rx="2" fill="#B91C1C"/>
+    <text x="344.0" y="470.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Fail-Closed Policy</tspan></text>
+    <text x="344.0" y="489.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">Global + per-account</tspan></text>
+    <text x="344.0" y="507.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">switch, allowlists</tspan></text>
+    <text x="344.0" y="525.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">&amp; submission budget</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_stdio" data-bbox="612,142,218,130">
+    <rect x="612" y="142" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="613" y="150" width="4" height="114" rx="2" fill="#15803D"/>
+    <text x="628.0" y="166.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Local Stdio (9)</tspan></text>
+    <text x="628.0" y="185.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">universal-email-mcp</tspan></text>
+    <text x="628.0" y="203.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">local node:sqlite</tspan></text>
+    <text x="628.0" y="221.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">zero open ports</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_cloud" data-bbox="612,294,218,130">
+    <rect x="612" y="294" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="613" y="302" width="4" height="114" rx="2" fill="#15803D"/>
+    <text x="628.0" y="318.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Cloud Engine (27)</tspan></text>
+    <text x="628.0" y="337.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">Vercel + Neon DB</tspan></text>
+    <text x="628.0" y="355.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">REST API + Console</tspan></text>
+    <text x="628.0" y="373.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">multi-account queue</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_imap" data-bbox="612,446,218,130">
+    <rect x="612" y="446" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="613" y="454" width="4" height="114" rx="2" fill="#15803D"/>
+    <text x="628.0" y="470.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Generic IMAP/SMTP</tspan></text>
+    <text x="628.0" y="489.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">TLS-only 993 / 465</tspan></text>
+    <text x="628.0" y="507.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">SSRF + CRLF guard</tspan></text>
+    <text x="628.0" y="525.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">untrusted HTML tag</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_mock" data-bbox="896,142,220,130">
+    <rect x="896" y="142" width="220" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="897" y="150" width="4" height="114" rx="2" fill="#4338CA"/>
+    <text x="912.0" y="166.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Offline Mock Suite</tspan></text>
+    <text x="912.0" y="185.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">Mock mailboxes +</tspan></text>
+    <text x="912.0" y="203.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">in-memory IMAP/SMTP</tspan></text>
+    <text x="912.0" y="221.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">zero real secrets</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_ci" data-bbox="896,294,220,130">
+    <rect x="896" y="294" width="220" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="897" y="302" width="4" height="114" rx="2" fill="#4338CA"/>
+    <text x="912.0" y="318.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">GitHub Actions CI</tspan></text>
+    <text x="912.0" y="337.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">323 Vitest + lint</tspan></text>
+    <text x="912.0" y="355.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">esbuild bundle test</tspan></text>
+    <text x="912.0" y="373.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">MV3 extension tests</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="c_docs" data-bbox="896,446,220,130">
+    <rect x="896" y="446" width="220" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
+    <rect x="897" y="454" width="4" height="114" rx="2" fill="#4338CA"/>
+    <text x="912.0" y="470.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Editable Diagram CI</tspan></text>
+    <text x="912.0" y="489.7" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">Source .drawio XML</tspan></text>
+    <text x="912.0" y="507.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">Sunlit Paper SVG</tspan></text>
+    <text x="912.0" y="525.5" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="13">zero-overlap check</tspan></text>
+  </g>
+  <g data-role="edge" data-edge="e1">
+    <path d="M 262.0 207.0 L 328.0 207.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ea580c)"/>
+  </g>
+  <g data-role="edge" data-edge="e2">
+    <path d="M 262.0 359.0 L 328.0 359.0" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-1d4ed8)"/>
+  </g>
+  <g data-role="edge" data-edge="e3">
+    <path d="M 262.0 511.0 L 328.0 511.0" fill="none" stroke="#CA8A04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ca8a04)"/>
+  </g>
+  <g data-role="edge" data-edge="e4">
+    <path d="M 546.0 207.0 L 612.0 207.0" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-1d4ed8)"/>
+  </g>
+  <g data-role="edge" data-edge="e5">
+    <path d="M 546.0 359.0 L 612.0 359.0" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-1d4ed8)"/>
+  </g>
+  <g data-role="edge" data-edge="e6">
+    <path d="M 546.0 511.0 L 612.0 511.0" fill="none" stroke="#B91C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-b91c1c)"/>
+  </g>
+  <g data-role="edge" data-edge="e7">
+    <path d="M 830.0 207.0 L 896.0 207.0" fill="none" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-15803d)"/>
+  </g>
+  <g data-role="edge" data-edge="e8">
+    <path d="M 830.0 359.0 L 896.0 359.0" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-4338ca)"/>
+  </g>
+  <g data-role="step-badge" data-vertex="b01" data-bbox="230,130,26,26">
+    <circle cx="243.0" cy="143.0" r="13.0" fill="#EA580C" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="243.0" y="147.3" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12" font-weight="700" fill="#FFFDF9"><tspan xml:space="preserve">01</tspan></text>
+  </g>
+  <g data-role="step-badge" data-vertex="b02" data-bbox="514,130,26,26">
+    <circle cx="527.0" cy="143.0" r="13.0" fill="#1D4ED8" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="527.0" y="147.3" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12" font-weight="700" fill="#FFFDF9"><tspan xml:space="preserve">02</tspan></text>
+  </g>
+  <g data-role="step-badge" data-vertex="b03" data-bbox="798,130,26,26">
+    <circle cx="811.0" cy="143.0" r="13.0" fill="#15803D" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="811.0" y="147.3" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12" font-weight="700" fill="#FFFDF9"><tspan xml:space="preserve">03</tspan></text>
+  </g>
+  <g data-role="step-badge" data-vertex="b04" data-bbox="1084,130,26,26">
+    <circle cx="1097.0" cy="143.0" r="13.0" fill="#4338CA" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="1097.0" y="147.3" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12" font-weight="700" fill="#FFFDF9"><tspan xml:space="preserve">04</tspan></text>
+  </g>
+</svg>
