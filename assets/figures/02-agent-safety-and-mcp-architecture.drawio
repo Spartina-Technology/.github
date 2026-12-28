@@ -4,10 +4,10 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="hdr_title" value="&lt;b&gt;Fail-Closed Agent Safety — Read-Only Default to Human-Approved Action&lt;/b&gt;" style="role=header;fillColor=none;strokeColor=none;fontSize=22;fontColor=#1B1E23;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="hdr_title" value="&lt;b&gt;What happens to a local email draft?&lt;/b&gt;" style="role=header;fillColor=none;strokeColor=none;fontSize=22;fontColor=#1B1E23;align=left;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="30" y="18" width="1100" height="32" as="geometry" />
         </mxCell>
-        <mxCell id="hdr_sub" value="Six-stage defense chain isolating untrusted external content from irreversible outbound side effects" style="role=header;fillColor=none;strokeColor=none;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="hdr_sub" value="Follow a single local draft from the mock mailbox to the last check before SMTP submission." style="role=header;fillColor=none;strokeColor=none;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="30" y="52" width="1100" height="22" as="geometry" />
         </mxCell>
         <mxCell id="zone_read" value="&lt;b&gt;Layer 1 · Read-Only Discovery (Safe Default)&lt;/b&gt;" style="container=1;rounded=1;fillColor=#EEF4FF;strokeColor=#93C5FD;strokeWidth=1.5;fontSize=15;fontColor=#1E3A8A;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
@@ -22,7 +22,7 @@
         <mxCell id="zone_deny" value="&lt;b&gt;Fail-Closed Denials&lt;/b&gt;" style="container=1;rounded=1;fillColor=#FEF2F2;strokeColor=#FCA5A5;strokeWidth=1.5;fontSize=15;fontColor=#7F1D1D;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
           <mxGeometry x="864" y="88" width="266" height="536" as="geometry" />
         </mxCell>
-        <mxCell id="c1" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Tool Discovery &amp; Scope&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;OAuth defaults to read-only&lt;br&gt;explicit JSON tool schemas&lt;br&gt;secrets never leave server&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#1D4ED8;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_read">
+        <mxCell id="c1" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Tool Discovery &amp; Scope&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Local mailbox settings&lt;br&gt;explicit JSON tool schemas&lt;br&gt;credentials stay local&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#1D4ED8;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_read">
           <mxGeometry x="18" y="46" width="340" height="106" as="geometry" />
         </mxCell>
         <mxCell id="b01" value="01" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#1D4ED8;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_read">
@@ -40,7 +40,7 @@
         <mxCell id="b03" value="03" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#CA8A04;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_human">
           <mxGeometry x="326" y="34" width="26" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="c4" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Human Single-Use Token&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Minted out-of-band via CLI&lt;br&gt;bound to account + draft hash&lt;br&gt;15m TTL, stored hashed only&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#EA580C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_human">
+        <mxCell id="c4" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Human Single-Use Token&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Minted out-of-band via CLI&lt;br&gt;bound to account + draft hash&lt;br&gt;Expires after a time limit&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#EA580C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_human">
           <mxGeometry x="426" y="46" width="346" height="106" as="geometry" />
         </mxCell>
         <mxCell id="b04" value="04" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#EA580C;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_human">
@@ -52,7 +52,7 @@
         <mxCell id="b05" value="05" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#15803D;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_exec">
           <mxGeometry x="326" y="34" width="26" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="c6" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Token Burn &amp; Audited Send&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Token burned before SMTP&lt;br&gt;TLS 465 delivery + receipt&lt;br&gt;secrets redacted in stderr&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_exec">
+        <mxCell id="c6" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Token Burn &amp; Audited Send&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Token burned before SMTP&lt;br&gt;Check provider receipt&lt;br&gt;secrets redacted in stderr&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_exec">
           <mxGeometry x="426" y="46" width="346" height="106" as="geometry" />
         </mxCell>
         <mxCell id="b06" value="06" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#15803D;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_exec">
@@ -101,7 +101,7 @@
         <mxCell id="ed3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#B91C1C;strokeWidth=2;fontSize=13;fontColor=#1B1E23;dashed=1;dashPattern=6 4;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c6" target="d3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ftr_legend" value="Invariant: Sending is disabled by default; an agent cannot self-mint an approval token inside the MCP session." style="role=footer;rounded=1;fillColor=#EFECE4;strokeColor=#D6D1C4;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="1">
+        <mxCell id="ftr_legend" value="Local sending is off by default. Editing an approved draft requires fresh approval." style="role=footer;rounded=1;fillColor=#EFECE4;strokeColor=#D6D1C4;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="1">
           <mxGeometry x="30" y="654" width="1100" height="30" as="geometry" />
         </mxCell>
       </root>
