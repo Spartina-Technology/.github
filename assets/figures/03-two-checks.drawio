@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="compare-two-actions" name="Check the file marker and the approved draft">
+    <mxGraphModel pageWidth="1160" pageHeight="596" background="#F7F5F0" grid="1" gridSize="10" page="1" pageScale="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_files" value="&lt;font color='#1E3A8A' style='font-size:44px'&gt;&lt;b&gt;Agent Continue&lt;/b&gt;&lt;/font&gt;" style="role=header;html=1;fillColor=none;strokeColor=none;strokeWidth=2;accentColor=none;fontSize=36;fontColor=#1B1E23;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="22" y="15" width="546" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="start_files" value="&lt;font color='#1B1E23' style='font-size:40px'&gt;&lt;b&gt;File says PLUM&lt;/b&gt;&lt;/font&gt;" style="rounded=1;html=1;fillColor=#EEF4FF;strokeColor=#93C5FD;strokeWidth=2;accentColor=#1D4ED8;fontSize=36;fontColor=#1E3A8A;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="22" y="99" width="546" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="edit_files" value="&lt;font color='#1B1E23' style='font-size:40px'&gt;&lt;b&gt;Chat says PEAR&lt;/b&gt;&lt;/font&gt;" style="rounded=1;html=1;fillColor=#FFF3EC;strokeColor=#FDBA74;strokeWidth=2;accentColor=#EA580C;fontSize=36;fontColor=#9A3412;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="22" y="270" width="546" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="act_files" value="&lt;font color='#1B1E23' style='font-size:39px'&gt;&lt;b&gt;Read unverified&lt;/b&gt;&lt;/font&gt;" style="rounded=1;html=1;fillColor=#EEF2FF;strokeColor=#A5B4FC;strokeWidth=2;accentColor=#4338CA;fontSize=36;fontColor=#3730A3;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="22" y="441" width="546" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="one_files" source="start_files" target="edit_files" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#525B6B;strokeWidth=3;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="two_files" source="edit_files" target="act_files" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#525B6B;strokeWidth=3;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_mail" value="&lt;font color='#1E3A8A' style='font-size:44px'&gt;&lt;b&gt;Email MCP&lt;/b&gt;&lt;/font&gt;" style="role=header;html=1;fillColor=none;strokeColor=none;strokeWidth=2;accentColor=none;fontSize=36;fontColor=#1B1E23;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="592" y="15" width="546" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="start_mail" value="&lt;font color='#1B1E23' style='font-size:40px'&gt;&lt;b&gt;Meet at 10 am&lt;/b&gt;&lt;/font&gt;" style="rounded=1;html=1;fillColor=#EEF4FF;strokeColor=#93C5FD;strokeWidth=2;accentColor=#1D4ED8;fontSize=36;fontColor=#1E3A8A;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="592" y="99" width="546" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="edit_mail" value="&lt;font color='#1B1E23' style='font-size:40px'&gt;&lt;b&gt;Meet at 11 am&lt;/b&gt;&lt;/font&gt;" style="rounded=1;html=1;fillColor=#FFF3EC;strokeColor=#FDBA74;strokeWidth=2;accentColor=#EA580C;fontSize=36;fontColor=#9A3412;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="592" y="270" width="546" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="act_mail" value="&lt;font color='#1B1E23' style='font-size:39px'&gt;&lt;b&gt;Review again&lt;/b&gt;&lt;/font&gt;" style="rounded=1;html=1;fillColor=#ECFDF3;strokeColor=#86EFAC;strokeWidth=2;accentColor=#15803D;fontSize=36;fontColor=#166534;align=center;verticalAlign=middle;spacingTop=6;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="592" y="441" width="546" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="one_mail" source="start_mail" target="edit_mail" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#525B6B;strokeWidth=3;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="two_mail" source="edit_mail" target="act_mail" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#525B6B;strokeWidth=3;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

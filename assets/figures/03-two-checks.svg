@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 596" width="1160" height="596" role="img">
+  <defs>
+    <filter id="card-shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1b1e23" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow-525b6b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#525B6B"/></marker>
+  </defs>
+  <rect data-role="canvas-bg" x="0" y="0" width="1160" height="596" rx="12" fill="#F7F5F0" stroke="#d6d1c4" stroke-width="1"/>
+  <g data-role="header" data-vertex="hdr_files" data-bbox="22,15,546,75">
+    <text x="295.0" y="62.6" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="44" font-weight="400" fill="#1B1E23"><tspan xml:space="preserve" font-weight="700" fill="#1E3A8A" font-size="44">Agent Continue</tspan></text>
+  </g>
+  <g data-role="header" data-vertex="hdr_mail" data-bbox="592,15,546,75">
+    <text x="865.0" y="62.6" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="44" font-weight="400" fill="#1B1E23"><tspan xml:space="preserve" font-weight="700" fill="#1E3A8A" font-size="44">Email MCP</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="start_files" data-bbox="22,99,546,122">
+    <rect x="22" y="99" width="546" height="122" rx="10" fill="#EEF4FF" stroke="#93C5FD" stroke-width="2" filter="url(#card-shadow)"/>
+    <rect x="23" y="107" width="4" height="106" rx="2" fill="#1D4ED8"/>
+    <text x="295.0" y="169.2" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="40" font-weight="400" fill="#1E3A8A"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="40">File says PLUM</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="edit_files" data-bbox="22,270,546,122">
+    <rect x="22" y="270" width="546" height="122" rx="10" fill="#FFF3EC" stroke="#FDBA74" stroke-width="2" filter="url(#card-shadow)"/>
+    <rect x="23" y="278" width="4" height="106" rx="2" fill="#EA580C"/>
+    <text x="295.0" y="340.2" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="40" font-weight="400" fill="#9A3412"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="40">Chat says PEAR</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="act_files" data-bbox="22,441,546,122">
+    <rect x="22" y="441" width="546" height="122" rx="10" fill="#EEF2FF" stroke="#A5B4FC" stroke-width="2" filter="url(#card-shadow)"/>
+    <rect x="23" y="449" width="4" height="106" rx="2" fill="#4338CA"/>
+    <text x="295.0" y="511.0" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="39" font-weight="400" fill="#3730A3"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="39">Read unverified</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="start_mail" data-bbox="592,99,546,122">
+    <rect x="592" y="99" width="546" height="122" rx="10" fill="#EEF4FF" stroke="#93C5FD" stroke-width="2" filter="url(#card-shadow)"/>
+    <rect x="593" y="107" width="4" height="106" rx="2" fill="#1D4ED8"/>
+    <text x="865.0" y="169.2" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="40" font-weight="400" fill="#1E3A8A"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="40">Meet at 10 am</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="edit_mail" data-bbox="592,270,546,122">
+    <rect x="592" y="270" width="546" height="122" rx="10" fill="#FFF3EC" stroke="#FDBA74" stroke-width="2" filter="url(#card-shadow)"/>
+    <rect x="593" y="278" width="4" height="106" rx="2" fill="#EA580C"/>
+    <text x="865.0" y="340.2" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="40" font-weight="400" fill="#9A3412"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="40">Meet at 11 am</tspan></text>
+  </g>
+  <g data-role="card" data-vertex="act_mail" data-bbox="592,441,546,122">
+    <rect x="592" y="441" width="546" height="122" rx="10" fill="#ECFDF3" stroke="#86EFAC" stroke-width="2" filter="url(#card-shadow)"/>
+    <rect x="593" y="449" width="4" height="106" rx="2" fill="#15803D"/>
+    <text x="865.0" y="511.0" text-anchor="middle" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="39" font-weight="400" fill="#166534"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="39">Review again</tspan></text>
+  </g>
+  <g data-role="edge" data-edge="one_files">
+    <path d="M 295.0 221.0 L 295.0 270.0" fill="none" stroke="#525B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-525b6b)"/>
+  </g>
+  <g data-role="edge" data-edge="two_files">
+    <path d="M 295.0 392.0 L 295.0 441.0" fill="none" stroke="#525B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-525b6b)"/>
+  </g>
+  <g data-role="edge" data-edge="one_mail">
+    <path d="M 865.0 221.0 L 865.0 270.0" fill="none" stroke="#525B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-525b6b)"/>
+  </g>
+  <g data-role="edge" data-edge="two_mail">
+    <path d="M 865.0 392.0 L 865.0 441.0" fill="none" stroke="#525B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-525b6b)"/>
+  </g>
+</svg>

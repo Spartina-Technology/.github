@@ -1,42 +1,55 @@
 # Spartina Technology (米草科技)
 
-[Website preview](https://spartina-technology.github.io/spartina-tech-preview/) · [Team](https://spartina-technology.github.io/spartina-tech-preview/team.html) · [Tony Ye’s portfolio](https://1235357.github.io/)
+We build tools that let AI assistants run tasks on a PC and work with email. Here’s what to check when a chat returns the wrong marker or a meeting time changes after approval.
 
-## Public open-source repositories
+[Agent Continue](https://github.com/Spartina-Technology/agent-continue) · [Universal Email MCP](https://github.com/Spartina-Technology/universal-email-mcp) · [Website preview](https://spartina-technology.github.io/spartina-tech-preview/) · [Team](https://spartina-technology.github.io/spartina-tech-preview/team) · [Tony Ye’s portfolio](https://1235357.github.io/)
 
-**[Agent Continue](https://github.com/Spartina-Technology/agent-continue)** schedules browser chats across Chrome, Edge, and Firefox (`8` bound tabs, `3` concurrent dispatches, `1.2s` same-origin spacing). The optional `26`-tool Windows Bridge adds a self-healing OpenSSH tunnel supervisor, L1–L6 diagnostics (`200` listener vs `403` stale key vs `423` operator pause), and a `Verify client read` workspace marker check. [Guide & trace](https://spartina-technology.github.io/agent-continue/) · [v6.8.3 release](https://github.com/Spartina-Technology/agent-continue/releases/tag/v6.8.3)
+![Two examples. The chat returns PEAR for a file containing PLUM, so the read is unverified. An email changes from 10 am to 11 am and needs fresh approval.](https://raw.githubusercontent.com/Spartina-Technology/.github/main/assets/figures/03-two-checks.svg)
 
-**[Universal Email MCP](https://github.com/Spartina-Technology/universal-email-mcp)** runs one TypeScript mail core in two modes: a zero-port local `node:sqlite` stdio server (`9` tools) requiring an out-of-band SHA-256 draft approval token, and an isolated OAuth 2.1 cloud engine (`27` tools) enforcing `sending_enabled` account gates, rolling 7-day weekly cap cooldowns, and tiered `DT:SPM` provider breathers. [Offline mock trace](https://github.com/Spartina-Technology/universal-email-mcp#2-run-the-offline-worked-trace-local-stdio) · [Architecture guide](https://github.com/Spartina-Technology/universal-email-mcp/blob/main/docs/ARCHITECTURE-BLOG.md)
+**Did this chat read the file?** [Verify client read](https://spartina-technology.github.io/agent-continue/#ac-steps-title) creates a fresh marker on the PC. Give the chat only the path. If the reply differs, check which folder the client can reach.
 
-**[Spartina Tech Preview](https://github.com/Spartina-Technology/spartina-tech-preview)** is a static bilingual snapshot of our systems and engineering architecture notes. [Browse the preview](https://spartina-technology.github.io/spartina-tech-preview/)
+**Is this still the draft I approved?** Editing the meeting time changes the draft’s SHA-256 hash. The local mail server rejects the old approval before contacting the provider. [Follow one draft](https://1235357.github.io/agent-delivery-handbook/notes/blog-email-02-sha256-approval.html) · [Edit the diagram](https://github.com/Spartina-Technology/.github/blob/main/assets/figures/03-two-checks.drawio)
 
-## Worked trace: read-only default to approved action
+## Replay a failed tool call
 
-Fix a typo after approving a local email draft and the SHA-256 content hash changes, invalidating the single-use token before SMTP opens (`APPROVAL_INVALID`).
+From an [Agent Continue](https://github.com/Spartina-Technology/agent-continue) checkout at [9dde5ce](https://github.com/Spartina-Technology/agent-continue/commit/9dde5ceaf8327bd5e81ebb1742ddb137085690e9) with Node.js 22.13 or later, run
 
-![Local email draft: review the saved content, check approval and sending policy, then inspect the provider receipt.](https://raw.githubusercontent.com/Spartina-Technology/.github/main/assets/figures/02-agent-safety-and-mcp-architecture.svg)
+```sh
+node --test --test-name-pattern="a second session rejection" bridge/upstream-mcp-federation.test.mjs
+```
+
+The test simulates four pairs of session errors. After one retry, the bridge reports the last reply. [v6.8.4](https://github.com/Spartina-Technology/agent-continue/releases/tag/v6.8.4) reported 404 even when the second call returned 400. [Switch the second reply](https://1235357.github.io/agent-delivery-handbook/notes/blog-ac-03-l1-l6-recovery.html#last-session-reply).
 
 <details>
-<summary>Run the offline checks with mock fixtures</summary>
+<summary>Browser scheduling and the Windows bridge</summary>
 
-Requires Node.js `>= 22.5.0` (no live mailbox credentials needed):
+Chrome, Edge and Firefox can each track up to 8 chats per profile. The scheduler starts up to 3 dispatches at once and spaces them at least 1.2 seconds apart on the same origin. The optional Windows bridge offers 18 core tools and 8 desktop tools. [Installation and diagnostics](https://spartina-technology.github.io/agent-continue/)
 
-```bash
+</details>
+
+<details>
+<summary>Run the mail tests without a real mailbox</summary>
+
+Use Node.js 22.5 or later and npm 10 or later. The tests use stand-ins for mail servers.
+
+```sh
 git clone https://github.com/Spartina-Technology/universal-email-mcp.git
 cd universal-email-mcp
 npm ci && npm run build && npm test
 ```
 
-[SHA-256 approval note](https://1235357.github.io/agent-delivery-handbook/notes/blog-email-02-sha256-approval.html) · [Editable `.drawio`](https://github.com/Spartina-Technology/.github/blob/main/assets/figures/02-agent-safety-and-mcp-architecture.drawio)
+[Local mode](https://github.com/Spartina-Technology/universal-email-mcp#2-run-the-offline-worked-trace-local-stdio) exposes 9 tools over standard input and output. [Cloud mode](https://github.com/Spartina-Technology/universal-email-mcp/blob/main/docs/ARCHITECTURE-BLOG.md) exposes 27 tools and checks each account’s permission to send and its rolling seven-day limit.
+
+![Local email draft: review the saved content, check approval and sending policy, then inspect the provider receipt.](https://raw.githubusercontent.com/Spartina-Technology/.github/main/assets/figures/02-agent-safety-and-mcp-architecture.svg)
+
+[Editable mail diagram](https://github.com/Spartina-Technology/.github/blob/main/assets/figures/02-agent-safety-and-mcp-architecture.drawio)
 
 </details>
 
-## Ecosystem map
-
 <details>
-<summary>Browser and mail clients, local tools, cloud service, and offline tests</summary>
+<summary>Trace three requests through access checks, actions and results</summary>
 
-![Spartina project map, from clients to tools and offline checks](https://raw.githubusercontent.com/Spartina-Technology/.github/main/assets/figures/01-spartina-ecosystem-map.svg)
+![Three independent paths. Compare a client reply with its file, inspect a cloud send result, or find a rejected approval after editing a local draft.](https://raw.githubusercontent.com/Spartina-Technology/.github/main/assets/figures/01-spartina-ecosystem-map.svg)
 
 [Editable `.drawio`](https://github.com/Spartina-Technology/.github/blob/main/assets/figures/01-spartina-ecosystem-map.drawio) · [SVG compiler & validator](https://github.com/Spartina-Technology/.github/blob/main/scripts/render_sunlit_drawio_svg.py)
 
