@@ -41,7 +41,7 @@
     <rect x="44" y="142" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
     <rect x="45" y="150" width="4" height="114" rx="2" fill="#EA580C"/>
     <text x="60.0" y="166.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Agent Continue</tspan></text>
-    <text x="60.0" y="186.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">v6.8.4 · 8 chats</tspan></text>
+    <text x="60.0" y="186.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">v6.8.6 · 8 chats</tspan></text>
     <text x="60.0" y="205.9" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">3 dispatch slots</tspan></text>
     <text x="60.0" y="225.2" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">per browser profile</tspan></text>
   </g>
@@ -97,8 +97,8 @@
     <rect x="612" y="294" width="218" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
     <rect x="613" y="302" width="4" height="114" rx="2" fill="#15803D"/>
     <text x="628.0" y="318.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Mail queue</tspan></text>
-    <text x="628.0" y="338.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">Check the rolling</tspan></text>
-    <text x="628.0" y="357.9" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">seven-day limit</tspan></text>
+    <text x="628.0" y="338.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">RFC 8058 headers &amp;</tspan></text>
+    <text x="628.0" y="357.9" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">rolling 7d limit</tspan></text>
     <text x="628.0" y="377.2" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">before sending.</tspan></text>
   </g>
   <g data-role="card" data-vertex="c_stop" data-bbox="612,446,218,130">
@@ -121,9 +121,9 @@
     <rect x="896" y="294" width="220" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
     <rect x="897" y="302" width="4" height="114" rx="2" fill="#4338CA"/>
     <text x="912.0" y="318.8" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-weight="700" fill="#1B1E23" font-size="15">Send result</tspan></text>
-    <text x="912.0" y="338.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">Check the provider</tspan></text>
-    <text x="912.0" y="357.9" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">response and any</tspan></text>
-    <text x="912.0" y="377.2" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">retry delay.</tspan></text>
+    <text x="912.0" y="338.6" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">Provider response &amp;</tspan></text>
+    <text x="912.0" y="357.9" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">IMAP error recovery</tspan></text>
+    <text x="912.0" y="377.2" text-anchor="start" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#2E3440"><tspan xml:space="preserve" font-size="14">on healthy sync.</tspan></text>
   </g>
   <g data-role="card" data-vertex="c_notice" data-bbox="896,446,220,130">
     <rect x="896" y="446" width="220" height="130" rx="10" fill="#FFFDF9" stroke="#D6D1C4" stroke-width="1.4" filter="url(#card-shadow)"/>
