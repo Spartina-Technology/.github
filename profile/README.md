@@ -56,10 +56,10 @@ npm ci && npm run build && npm test
 </details>
 
 <details>
-<summary>Shipped platform systems: Studio V26 and WeFlow / Grass</summary>
+<summary>Shipped platform systems: Studio V27, Forge R42, and WeFlow / Grass R42</summary>
 
-- **Spartina Studio V26:** 3D bare-phone/with-case PBR viewer (`2,414` tests), V26 48 fps cinema post engine (`Real-CUGAN` + flow deflicker + `RIFE v4.26`, `17x–31x` faster VSR), and CPU curator face and 5-voice anti-robotic separation QA ([case study](https://1235357.github.io/projects/spartina-studio.html) · [live customizer](https://studio.spartina.tech/customize)).
-- **WeFlow / Grass:** Append-only DAG + SQLite FTS5 canonical memory ledger with `PreparedContext` compaction, paste-readback and positive-readiness operator guards ([repository](https://github.com/1235357/weflow-harness)).
-- **Northwestern Forge × Zebra v1.2.2:** Evidence-based documentation verification archive ([case study](https://1235357.github.io/projects/zebra-techdocs.html)).
+- **Spartina Studio V27.** Built by Yingda Yu and the Spartina Technology team. Ships a unified hover-live gallery, 16:9 desktop series, `2,417` tests, `20/20` Museum Rooms, Post #18 EN/ZH, and the 3D bare-phone/with-case PBR customizer ([case study](https://1235357.github.io/projects/spartina-studio.html) · [live customizer](https://studio.spartina.tech/customize)).
+- **Forge R42 and WeFlow / Grass R42.** Built by Yingda Yu and the Spartina Technology team. Forge R42 cuts console text noise by `80%`, removes all raw ports behind a same-origin `/api/wb/` proxy, and passes `493` frontend and `1,521` backend tests. Grass R42 adds the unified project asset router, 3-state local vision circuit breaker, MCP `404` single-retry discovery, and bounded poller backoff, open-sourced in `weflow/agentops/asset_router_cb.py` alongside the append-only DAG + SQLite FTS5 ledger ([repository](https://github.com/1235357/weflow-harness)).
+- **Northwestern Forge × Zebra v1.2.2.** Evidence-based documentation verification archive ([case study](https://1235357.github.io/projects/zebra-techdocs.html)).
 
 </details>
